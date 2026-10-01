@@ -2,3 +2,12 @@ venv/
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+# Raw scientific datasets
+data/raw/HEL1OS/
+data/raw/HEL1OS_extracted/
+data/raw/SoLEXS/
+data/raw/SoLEXS_extracted/
+
+# Windows system files
+desktop.ini
+data/raw/NOAA/*.nc
